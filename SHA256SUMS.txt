@@ -1,2 +1,2 @@
-05702b6ba510e513f1bc51a890ed7a5385b0cfa19d4582fe4420a09d2ccace5c  EmDav-Capcom-ZN2-Pocket-v0.1.0.zip
-0d7faa4d2b3a43c8ef9eceb66324481c6df0be4c08e953791f52e6310d6ccd26  EmDav-Capcom-ZN2-Source-v0.1.0.zip
+05baca2ff2bac17c8c55dd44019d2ea4b14d0ad6b0b3313b58e940bca812fe12  EmDav-Capcom-ZN2-Pocket-v0.1.0.zip
+ec8de1fb626da0a715b1dced0d4bca63360560a20c9e7f77c8a0b9e302858b98  EmDav-Capcom-ZN2-Source-v0.1.0.zip
