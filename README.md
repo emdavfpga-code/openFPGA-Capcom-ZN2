@@ -2,9 +2,9 @@
 
 # Capcom ZN-2 for Analogue Pocket
 
-**EmDav · v0.1.0 · Early Release**
+**EmDav · v0.1.0**
 
-Seven arcade games share one FPGA design. Launch an individual game from **Arcade** or open **Arcade Multi → Capcom ZN-2** to choose from the collection.
+Play seven Capcom ZN-2 arcade games on Analogue Pocket, including Street Fighter EX2 Plus, Rival Schools and Strider 2. Each game instance includes a matching MRA in the Pocket ZIP. Launch an individual game from **Arcade** or open **Arcade Multi → Capcom ZN-2** to choose from the collection.
 
 [Download the Pocket package](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2/releases/download/v0.1.0/EmDav-Capcom-ZN2-Pocket-v0.1.0.zip) · [Source and release notes](https://github.com/emdavfpga-code/openFPGA-Capcom-ZN2/releases/tag/v0.1.0)
 
@@ -57,7 +57,7 @@ python D:/Tools/CapcomZN2/pack.py all ./roms --root D:/
 
 Select adds a credit. Start begins play. L2 pauses. Use Test Mode followed by Soft Reset for service settings. Rival Schools uses four buttons. The other entries default to the six-button layout. Try Original speed in Turbo Speed if a game runs too fast.
 
-## Early release and source
+## Build and source
 
 Build 16. The packaged menus have not been retested on hardware. Report the game, region, settings and steps to reproduce any issues.
 
