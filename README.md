@@ -64,3 +64,9 @@ Build 16. The packaged menus have not been retested on hardware. Report the game
 Download **EmDav-Capcom-ZN2-Source-v0.1.0.zip** from Releases for the Quartus project and build instructions. Run **python check_mra.py** followed by the Pocket ZIP path to validate the instance pairs.
 
 Pocket port by EmDav. Based on XelaNotPu's ZN MiSTer work and Laxer3A's PSX core. QSound by the Jotego project. GPL-3.0. See source files for individual notices.
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
